@@ -20,6 +20,7 @@ For an intro to JMeter concepts and components, you can check [JMeter official d
 <!-- @include: jmx2dsl.md -->
 <!-- @include: scale/index.md -->
 <!-- @include: ai-assistance.md -->
+<!-- @include: ci-regression-checks.md -->
 <!-- @include: autostop.md -->
 <!-- @include: thread-groups/index.md -->
 <!-- @include: debugging/index.md -->
